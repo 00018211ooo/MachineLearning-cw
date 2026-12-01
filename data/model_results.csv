@@ -1,0 +1,4 @@
+Model,Recall (TPR),TNR,Precision,F1,ROC AUC,PR AUC
+Logistic Regression,0.781,0.73,0.241,0.369,0.835,0.394
+Decision Tree,0.767,0.895,0.446,0.564,0.904,0.638
+Random Forest,0.799,0.876,0.415,0.546,0.912,0.673
